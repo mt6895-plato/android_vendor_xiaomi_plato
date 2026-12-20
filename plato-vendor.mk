@@ -597,7 +597,7 @@ PRODUCT_PACKAGES += \
     batterysecret \
     camerahalserver \
     vendor.dolby.hardware.dms@2.0-service \
-    mi_thermald 
+    mi_thermald
 
 PRODUCT_PACKAGES += \
     vendor_bin_crossbuild_DataSet_SQLiteModule_db_ae_ParameterDB_ae_db \
